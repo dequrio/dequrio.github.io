@@ -1,6 +1,6 @@
 # dequrio · Projects
 
-[English](https://dequrio.github.io/) · [Русский](https://dequrio.github.io/?lang=ru)
+[English](https://github.tr0llik.ru/) · [Русский](https://github.tr0llik.ru/?lang=ru)
 
 The personal project catalog of [dequrio](https://github.com/dequrio). It links to Codex Pulse, SecureKeyGen and Steam Badge Checker.
 
